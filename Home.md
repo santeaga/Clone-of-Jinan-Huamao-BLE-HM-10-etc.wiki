@@ -2,6 +2,7 @@ Welcome to the Clone-of-Jinan-Huamao-BLE-HM-10-etc wiki!
 [bluetooth40_en.zip](https://github.com/santeaga/Clone-of-Jinan-Huamao-BLE-HM-10-etc/files/10413325/bluetooth40_en.zip)
 
 ## Module version:
+[Module version](https://github.com/santeaga/Clone-of-Jinan-Huamao-BLE-HM-10-etc/wiki/Product-model)
 * HM-01 to HM-09 is Bluetooth V2.1 version.
 * HM-10, HM-11 is Bluetooth V4.0 BLE version.
 * HM-12, HM-13 is Bluetooth Dual mode support EDR 4.0 and BLE 4.0
