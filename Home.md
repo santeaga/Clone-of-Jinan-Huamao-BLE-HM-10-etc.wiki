@@ -1,6 +1,15 @@
 Welcome to the Clone-of-Jinan-Huamao-BLE-HM-10-etc wiki!
 [bluetooth40_en.zip](https://github.com/santeaga/Clone-of-Jinan-Huamao-BLE-HM-10-etc/files/10413325/bluetooth40_en.zip)
 
+## Module version:
+* HM-01 to HM-09 is Bluetooth V2.1 version.
+* HM-10, HM-11 is Bluetooth V4.0 BLE version.
+* HM-12, HM-13 is Bluetooth Dual mode support EDR 4.0 and BLE 4.0
+* HM-16, HM-17 is Bluetooth V4.1 and V4.2 BLE version.
+* HM-18, HM-19 is Bluetooth V4.2 and V5.0 BLE version.
+* HM-01, HM-02, HM-09, HM-10, HM-16 and HM-18 is Pins to Pins.
+* HM-05, HM-06, HM-07, HM-11, HM-17 and HM-19 is Pins to Pins.
+
 # ☆ Type: HM-10S-A
 ![HM-10C-A](https://user-images.githubusercontent.com/10695233/212367826-7b00b488-6fa8-4636-af7d-2e1f9a46fbd3.png)
 
