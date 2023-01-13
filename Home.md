@@ -24,19 +24,19 @@ Welcome to the Clone-of-Jinan-Huamao-BLE-HM-10-etc wiki!
 # ☆ Type: HM-10C-A
 ![HM-10C-A](https://user-images.githubusercontent.com/10695233/212368136-52f32cfe-f37f-4fb3-ba4f-7b8162c59f5b.png)
 
-☆ Size: 13 * 27 * 2.2 mm
-☆ BT Version: V4.0 BLE
-☆ Hardware: CC254x; On board 32MHz; On board 32.768KHz
-☆ Firmware: V610/707
-☆ Status: In production
-☆ Price: 9.50~13.80CNY/PCS
+* Size: 13 * 27 * 2.2 mm
+* BT Version: V4.0 BLE
+* Hardware: CC254x; On board 32MHz; On board 32.768KHz
+* Firmware: V610/707
+* Status: In production
+* Price: 9.50~13.80CNY/PCS
 
 # ☆ Type: HM-10C-B
 ![HM-10C-B](https://user-images.githubusercontent.com/10695233/212368256-ef28c4f8-51d8-4b3a-ac07-aabd255dd5ac.png)
 
-☆ Size: 13 * 27 * 2.2 mm
-☆ BT Version: V4.0 BLE
-☆ Hardware: CC254x; On board 32MHz; RC 32.768KHz in chip
-☆ Firmware: V610/707
-☆ Status: In production
-☆ Price: 9.10~13.50/CNY/PCS
+* ☆ Size: 13 * 27 * 2.2 mm
+* ☆ BT Version: V4.0 BLE
+* ☆ Hardware: CC254x; On board 32MHz; RC 32.768KHz in chip
+* ☆ Firmware: V610/707
+* ☆ Status: In production
+* ☆ Price: 9.10~13.50/CNY/PCS
