@@ -1,7 +1,7 @@
 Welcome to the Clone-of-Jinan-Huamao-BLE-HM-10-etc wiki!
 [bluetooth40_en.zip](https://github.com/santeaga/Clone-of-Jinan-Huamao-BLE-HM-10-etc/files/10413325/bluetooth40_en.zip)
 
-## Module version:
+## Product model:
 [Module version](https://github.com/santeaga/Clone-of-Jinan-Huamao-BLE-HM-10-etc/wiki/Product-model)
 
 
