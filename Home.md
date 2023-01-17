@@ -3,6 +3,15 @@ Welcome to the Clone-of-Jinan-Huamao-BLE-HM-10-etc wiki!
 
 ## Module version:
 [Module version](https://github.com/santeaga/Clone-of-Jinan-Huamao-BLE-HM-10-etc/wiki/Product-model)
+
+
+***
+# NB
+**In the current version the Bluetooth V4.0 BLE version doesn't work with PC systems, like Windows or Linux. 
+Work only with Android or iPhone systems**
+
+***
+
 * HM-01 to HM-09 is Bluetooth V2.1 version.
 * HM-10, HM-11 is Bluetooth V4.0 BLE version.
 * HM-12, HM-13 is Bluetooth Dual mode support EDR 4.0 and BLE 4.0
