@@ -79,3 +79,8 @@ Work only with Android or iPhone systems**
 * Firmware: V610/707
 * Status: In production
 *  ☆ Price: 9.30~13.60/CNY/PCS
+
+
+***
+Useful links:
+[Martyn Currey HM-10 Bluetooth 4ble modules](http://www.martyncurrey.com/hm-10-bluetooth-4ble-modules/)
