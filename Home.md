@@ -83,4 +83,7 @@ Work only with Android or iPhone systems**
 
 ***
 Useful links:
-[Martyn Currey HM-10 Bluetooth 4ble modules](http://www.martyncurrey.com/hm-10-bluetooth-4ble-modules/)
+* [Jinan Huamao Technology., Ltd. Co.](http://www.jnhuamao.cn/bluetooth.asp?id=1)
+* [Jinan Huamao Technology Download center --> ROM download](http://www.jnhuamao.cn/download_rom_en.asp?id=#)
+* [Martyn Currey HM-10 Bluetooth 4ble modules](http://www.martyncurrey.com/hm-10-bluetooth-4ble-modules/)
+* [DESHIDE TECH CO., LTD Wireless products, HM-10/19, HC-05/06 etc](https://www.deshide.com/Bluetooth-Module.html)
